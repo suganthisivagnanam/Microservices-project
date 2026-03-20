@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: ConfigServerPro1
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/suganthisivagnanam/config-repo
+          timeout: 20
+          clone-on-start: true
+
+server:
+  port: 9000		

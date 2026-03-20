@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: EurekaServerPro1
+eureka:
+  client:
+    register-with-eureka: false
+    fetch-registry: false
+server:
+  port: 8761
